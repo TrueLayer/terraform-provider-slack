@@ -7,7 +7,7 @@ management of Slack resources.
 
 ### Quick Start
 
-- [Using the provider ](https://registry.terraform.io/providers/TrueLayer/slack/latest/docs)
+- [Using the provider](https://registry.terraform.io/providers/TrueLayer/slack/latest/docs)
 
 ### Documentation
 
